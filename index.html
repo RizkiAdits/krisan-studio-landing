@@ -99,6 +99,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdro
 .chip{display:inline-block;vertical-align:middle;background:rgba(242,107,15,.12);color:var(--orange-d);font-family:Inter,sans-serif;font-size:.74rem;font-weight:600;padding:3px 9px;border-radius:999px;margin-left:4px}
 .promo-bar{background:var(--orange);color:#fff;border-radius:var(--radius);padding:14px 18px;margin-bottom:28px;font-size:.96rem;text-align:center}
 .promo-bar b{font-weight:600}
+.normal-only{display:none}
 .price small{font-family:Inter,sans-serif;font-size:.82rem;color:var(--muted);font-weight:400}
 .pkg ul{list-style:none;margin:16px 0 22px;flex:1}
 .pkg li{padding:6px 0 6px 26px;position:relative;font-size:.94rem;border-bottom:1px dashed var(--sand)}
@@ -191,7 +192,7 @@ footer a{color:#fff}
   <div class="wrap">
     <p class="eyebrow">Paket &amp; Harga</p>
     <h2 class="section-title">Pilih paket sesuai acaramu</h2>
-    <div class="promo-bar promo-only"><b>Promo akhir tahun: diskon 10% untuk semua paket.</b> Booking &amp; DP sampai 31 Desember 2026, untuk acara hingga 30 Juni 2027.</div>
+    <div class="promo-bar promo-only"><b>Promo akhir tahun: diskon 10% untuk semua paket.</b> Booking &amp; DP sampai 31 Desember 2026, untuk acara hingga 30 Juni 2027. <b>Free transport area Jakarta.</b></div>
     <p class="section-sub">Semua paket sudah termasuk kru, properti, ring light, dan desain custom. Harga di bawah untuk durasi 3 jam, kecuali Hemat, Regular, dan Duo (2 jam).</p>
 
     <div class="pkg-grid">
@@ -306,7 +307,8 @@ footer a{color:#fff}
       </details>
     </div>
     <p class="note promo-only">Diskon 10% berlaku juga untuk durasi lain di daftar ini.</p>
-    <p class="note">Harga belum termasuk biaya transport untuk area di luar Jakarta Barat dan sekitarnya. Hubungi kami untuk estimasi sesuai lokasi acaramu.</p>
+    <p class="note promo-only">Free transport untuk area Jakarta selama promo. Untuk acara di luar Jakarta, biaya transport menyesuaikan lokasi; hubungi kami untuk estimasi.</p>
+    <p class="note normal-only">Harga belum termasuk biaya transport untuk area di luar Jakarta Barat dan sekitarnya. Hubungi kami untuk estimasi sesuai lokasi acaramu.</p>
   </div>
 </section>
 
@@ -381,6 +383,7 @@ footer a{color:#fff}
   var end = Date.UTC(2026,11,31,16,59,59);
   if(Date.now() > end){
     document.querySelectorAll(".promo-only").forEach(function(e){e.style.display="none"});
+    document.querySelectorAll(".normal-only").forEach(function(e){e.style.display="block"});
     document.querySelectorAll(".now").forEach(function(e){e.textContent=e.getAttribute("data-normal")});
     document.querySelectorAll(".gap").forEach(function(e){e.textContent=e.getAttribute("data-normal")});
     document.querySelectorAll("[data-wa]").forEach(function(a){a.setAttribute("data-wa",a.getAttribute("data-wa").replace("promo 10% ",""))});
