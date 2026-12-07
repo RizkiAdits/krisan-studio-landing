@@ -120,6 +120,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdro
 .chip{display:inline-block;vertical-align:middle;background:rgba(242,107,15,.12);color:var(--orange-d);font-family:Inter,sans-serif;font-size:.74rem;font-weight:600;padding:3px 9px;border-radius:999px;margin-left:4px}
 .promo-bar{background:var(--orange);color:#fff;border-radius:var(--radius);padding:14px 18px;margin-bottom:28px;font-size:.96rem;text-align:center}
 .promo-bar b{font-weight:600}
+.dold{text-decoration:line-through;opacity:.55;font-weight:400;margin-right:6px}
+.dchip{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
 .normal-only{display:none}
 .price small{font-family:Inter,sans-serif;font-size:.82rem;color:var(--muted);font-weight:400}
 .pkg ul{list-style:none;margin:16px 0 22px;flex:1}
@@ -215,6 +217,7 @@ footer a{color:#fff}
     <p class="eyebrow">Layanan Digital</p>
     <h2 class="section-title">Lengkapi acaramu dengan layanan digital</h2>
     <p class="section-sub">Selain booth di lokasi, Krisan Studio juga menyiapkan undangan dan photobooth yang dipakai langsung dari HP tamu, tanpa instal aplikasi.</p>
+    <div class="promo-bar dpromo-only"><b>Promo opening: diskon 50% khusus produk digital.</b> Berlaku untuk semua paket Photobooth Virtual (Kamera Disposable ikut di paket Plus dan Unlimited). Pesan sampai 12 Desember 2026.</div>
     <div class="dgrid">
       <div class="dcard">
         <div class="ico" aria-hidden="true">💌</div>
@@ -224,15 +227,15 @@ footer a{color:#fff}
       </div>
       <div class="dcard">
         <div class="ico" aria-hidden="true">📸</div>
-        <h3>Photobooth Virtual</h3>
+        <h3>Photobooth Virtual <span class="dchip dpromo-only">Diskon 50%</span></h3>
         <p>Tamu scan QR, pilih frame dan stiker, pose dengan hitung mundur, lalu unduh strip foto atau GIF-nya dari HP. Frame bisa dibuat khusus untuk acaramu, dan fotonya bisa masuk album bersama.</p>
-        <div class="dact"><a class="btn btn-primary" href="/virtual/">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Photobooth Virtual untuk acara saya. Tanggal acara: ____ , lokasi: ____" href="#">Tanya Paket</a></div>
+        <div class="dact"><a class="btn btn-primary" href="/virtual/">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik promo 50% Photobooth Virtual untuk acara saya. Tanggal acara: ____ , lokasi: ____" href="#">Tanya Paket</a></div>
       </div>
       <div class="dcard">
         <div class="ico" aria-hidden="true">🎞️</div>
-        <h3>Kamera Disposable</h3>
+        <h3>Kamera Disposable <span class="dchip dpromo-only">Diskon 50%</span></h3>
         <p>Kamera sekali pakai virtual: tiap tamu dapat jatah jepretan dengan pilihan filter ala film, dan semua foto langsung terkumpul di album bersama acara.</p>
-        <div class="dact"><a class="btn btn-primary" href="/virtual/kamera.html?demo=1">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Kamera Disposable virtual untuk acara saya. Tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Tanya Paket</a></div>
+        <div class="dact"><a class="btn btn-primary" href="/virtual/kamera.html?demo=1">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik promo 50% Kamera Disposable virtual untuk acara saya. Tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Tanya Paket</a></div>
       </div>
     </div>
     <h3 class="cmph">Paket Photobooth Virtual</h3>
@@ -240,7 +243,7 @@ footer a{color:#fff}
     <div class="cmpwrap"><table class="cmp">
       <thead><tr><th></th><th>Mini</th><th>Standar</th><th>Plus</th><th>Unlimited</th></tr></thead>
       <tbody>
-        <tr><th>Harga</th><td><strong>Rp99.000</strong></td><td><strong>Rp199.000</strong></td><td><strong>Rp349.000</strong></td><td><strong>Rp599.000</strong></td></tr>
+        <tr><th>Harga</th><td><span class="dold dpromo-only">Rp99.000</span><strong class="dnow" data-normal="Rp99.000" data-promo="Rp49.500">Rp49.500</strong></td><td><span class="dold dpromo-only">Rp199.000</span><strong class="dnow" data-normal="Rp199.000" data-promo="Rp99.500">Rp99.500</strong></td><td><span class="dold dpromo-only">Rp349.000</span><strong class="dnow" data-normal="Rp349.000" data-promo="Rp174.500">Rp174.500</strong></td><td><span class="dold dpromo-only">Rp599.000</span><strong class="dnow" data-normal="Rp599.000" data-promo="Rp299.500">Rp299.500</strong></td></tr>
         <tr><th>Jumlah tamu</th><td>Sampai 30</td><td>Sampai 100</td><td>Sampai 250</td><td>Tanpa batas</td></tr>
         <tr><th>Frame</th><td>Frame standar</td><td>1 frame custom</td><td>Frame custom tanpa batas</td><td>Frame custom tanpa batas</td></tr>
         <tr><th>Tema personal &amp; kartu QR</th><td>-</td><td>Ya</td><td>Ya</td><td>Ya</td></tr>
@@ -248,7 +251,7 @@ footer a{color:#fff}
         <tr><th>Album aktif</th><td>30 hari</td><td>60 hari</td><td>90 hari</td><td>180 hari</td></tr>
       </tbody>
     </table></div>
-    <p style="margin-top:14px"><a class="btn btn-primary" data-wa="Halo Krisan Studio, saya tertarik paket Photobooth Virtual. Paket yang dipilih: ____ , tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Pesan Paket Virtual</a></p>
+    <p style="margin-top:14px"><a class="btn btn-primary" data-wa="Halo Krisan Studio, saya tertarik promo 50% paket Photobooth Virtual. Paket yang dipilih: ____ , tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Pesan Paket Virtual</a></p>
     <h3 class="cmph">Photobooth Virtual atau Kamera Disposable?</h3>
     <p class="section-sub" style="margin-bottom:14px">Keduanya dipakai dari HP tamu tanpa instal aplikasi, tapi rasanya berbeda. Bisa juga dipakai bersamaan di satu acara.</p>
     <div class="cmpwrap"><table class="cmp">
@@ -465,6 +468,13 @@ footer a{color:#fff}
     document.querySelectorAll(".gap").forEach(function(e){e.textContent=e.getAttribute("data-normal")});
     document.querySelectorAll("[data-wa]").forEach(function(a){a.setAttribute("data-wa",a.getAttribute("data-wa").replace("promo 10% ",""))});
     var b=document.querySelector(".badge"); if(b){b.textContent="Tersedia setiap weekend · Jabodetabek"}
+  }
+  // Promo digital berakhir 12 Des 2026 23:59 WIB; harga kembali normal
+  var dend = Date.UTC(2026,11,12,16,59,59);
+  if(Date.now() > dend){
+    document.querySelectorAll(".dpromo-only").forEach(function(e){e.style.display="none"});
+    document.querySelectorAll(".dnow").forEach(function(e){e.textContent=e.getAttribute("data-normal")});
+    document.querySelectorAll("[data-wa]").forEach(function(a){a.setAttribute("data-wa",a.getAttribute("data-wa").replace("promo 50% ",""))});
   }
   // Video galeri hanya diputar saat terlihat
   var vids = document.querySelectorAll(".gallery video");
