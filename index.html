@@ -51,6 +51,19 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdro
 .rot.out{opacity:0;transform:translateY(8px)}
 .foot-logo{height:64px;width:auto;margin:0 auto 12px;filter:brightness(0) invert(1);opacity:.95}
 .nav .btn{padding:10px 18px;font-size:.92rem}
+.navlinks{display:none;gap:22px;align-items:center;margin-left:auto;margin-right:22px}
+.navlinks a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--green)}
+.navlinks a:hover{color:var(--orange)}
+@media(min-width:760px){.navlinks{display:flex}}
+.dgrid{display:grid;gap:18px}
+.dcard{background:#fff;border:1px solid var(--sand);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;position:relative}
+.dcard .ico{width:46px;height:46px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+.dcard h3{font-size:1.2rem;color:var(--green);margin-bottom:6px}
+.dcard p{color:var(--muted);font-size:.95rem;flex:1;margin-bottom:18px}
+.dcard .dtag{position:absolute;top:18px;right:18px;background:rgba(242,107,15,.12);color:var(--orange-d);font-size:.74rem;font-weight:600;padding:3px 10px;border-radius:999px}
+.dcard .dact{display:flex;flex-wrap:wrap;gap:10px}
+.dcard .dact .btn{padding:10px 18px;font-size:.92rem}
+@media(min-width:760px){.dgrid{grid-template-columns:repeat(3,1fr)}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;padding:56px 0 72px;background:radial-gradient(800px 480px at 88% 8%,rgba(242,107,15,.30),transparent 60%),radial-gradient(700px 520px at 6% 100%,rgba(2,145,182,.40),transparent 62%),linear-gradient(135deg,var(--green) 0%,var(--green-2) 100%)}
@@ -149,6 +162,7 @@ footer a{color:#fff}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#" aria-label="Krisan Studio"><img src="img/logo-wordmark.svg" alt="Krisan Studio" width="90" height="46"></a>
+    <nav class="navlinks" aria-label="Menu"><a href="#digital">Layanan Digital</a><a href="#paket">Paket &amp; Harga</a><a href="/virtual/">Coba Photobooth Virtual</a></nav>
     <a class="btn btn-primary" data-wa="Halo Krisan Studio, saya mau tanya ketersediaan tanggal untuk acara saya." href="#">Chat WhatsApp</a>
   </div>
 </header>
@@ -183,7 +197,36 @@ footer a{color:#fff}
     <div class="promises">
       <div class="promise"><div class="num">1</div><h3>Desain frame custom</h3><p>Frame foto dan video dibuat sesuai tema acaramu, bukan template yang sama untuk semua klien.</p></div>
       <div class="promise"><div class="num">2</div><h3>Kru tiba 1 jam sebelumnya</h3><p>Tim datang dan menyiapkan semuanya 1 jam sebelum jam booking, jadi booth siap saat tamu pertama datang.</p></div>
-      <div class="promise"><div class="num">3</div><h3>Undangan digital gratis</h3><p>Di paket Duo dan Lengkap, undangan digital dari Ginara sudah termasuk, tanpa biaya tambahan.</p></div>
+      <div class="promise"><div class="num">3</div><h3>Undangan digital gratis</h3><p>Di paket Duo dan Lengkap, undangan digital dari Krisan Studio sudah termasuk, tanpa biaya tambahan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="digital">
+  <div class="wrap">
+    <p class="eyebrow">Layanan Digital</p>
+    <h2 class="section-title">Lengkapi acaramu dengan layanan digital</h2>
+    <p class="section-sub">Selain booth di lokasi, Krisan Studio juga menyiapkan undangan dan photobooth yang dipakai langsung dari HP tamu, tanpa instal aplikasi.</p>
+    <div class="dgrid">
+      <div class="dcard">
+        <div class="ico" aria-hidden="true">💌</div>
+        <h3>Undangan Digital</h3>
+        <p>Undangan online dengan nama tamu, RSVP, ucapan, dan tombol simpan tanggal. Gratis di paket Duo dan Lengkap.</p>
+        <div class="dact"><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Undangan Digital. Tanggal acara: ____ , nama mempelai: ____" href="#">Tanya Undangan Digital</a></div>
+      </div>
+      <div class="dcard">
+        <div class="ico" aria-hidden="true">📸</div>
+        <h3>Photobooth Virtual</h3>
+        <p>Tamu scan QR, pilih frame dan stiker, pose dengan hitung mundur, lalu unduh strip fotonya langsung dari HP.</p>
+        <div class="dact"><a class="btn btn-primary" href="/virtual/">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Photobooth Virtual untuk acara saya. Tanggal acara: ____ , lokasi: ____" href="#">Tanya Paket</a></div>
+      </div>
+      <div class="dcard">
+        <span class="dtag">Segera hadir</span>
+        <div class="ico" aria-hidden="true">🎞️</div>
+        <h3>Kamera Disposable</h3>
+        <p>Kamera sekali pakai virtual: tiap tamu dapat jatah foto, hasilnya dibuka sebagai album setelah acara selesai.</p>
+        <div class="dact"><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Kamera Disposable virtual untuk acara saya. Kabari kalau sudah tersedia ya." href="#">Kabari Saya</a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -258,7 +301,7 @@ footer a{color:#fff}
         <div class="price"><span class="old promo-only">Rp2.500.000</span><span class="now" data-normal="Rp2.500.000" data-promo="Rp2.250.000">Rp2.250.000</span> <span class="chip promo-only">Hemat 10%</span></div>
         <ul>
           <li>Dua booth, satu kontak</li>
-          <li>Undangan digital gratis dari Ginara</li>
+          <li>Undangan digital gratis dari Krisan Studio</li>
           <li>Desain frame custom untuk keduanya</li>
           <li>Kru profesional</li>
         </ul>
@@ -272,7 +315,7 @@ footer a{color:#fff}
         <div class="price"><span class="old promo-only">Rp3.600.000</span><span class="now" data-normal="Rp3.600.000" data-promo="Rp3.240.000">Rp3.240.000</span> <span class="chip promo-only">Hemat 10%</span></div>
         <ul>
           <li>Photobooth cetak unlimited + 360 video booth</li>
-          <li>Undangan digital gratis dari Ginara</li>
+          <li>Undangan digital gratis dari Krisan Studio</li>
           <li>Desain frame custom sesuai tema pernikahan</li>
           <li>Kru tiba 1 jam sebelum acara</li>
           <li>Hemat dibanding pesan satuan</li>
@@ -371,7 +414,7 @@ footer a{color:#fff}
   <div class="wrap">
     <img class="foot-logo" src="img/logo-wordmark.svg" alt="Krisan Studio" width="126" height="64">
     <p>Jakarta · WhatsApp 0857-1473-8696 · <a href="https://instagram.com/krisanstudio.id" rel="noopener">@krisanstudio.id</a></p>
-    <p style="margin-top:6px">Undangan digital oleh Ginara</p>
+    <p style="margin-top:6px"><a href="/virtual/">Photobooth Virtual</a> · <a href="#digital">Layanan Digital</a></p>
   </div>
 </footer>
 
