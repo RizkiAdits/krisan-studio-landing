@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photobooth Virtual Krisan Studio — Diskon 50%, Seluruh Indonesia</title>
+<meta name="description" content="Photobooth Virtual untuk acara di seluruh Indonesia: tamu scan QR, foto lewat HP tanpa instal aplikasi. Diskon 50% mulai Rp49.500, sampai 12 Desember 2026.">
+<meta property="og:title" content="Photobooth Virtual Krisan Studio — Diskon 50%">
+<meta property="og:description" content="Tamu scan QR dan foto lewat HP, tanpa instal aplikasi. Mulai Rp49.500 sampai 12 Des 2026.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://krisan-studio.ginara.tech/img/booth-unit.png">
+<link rel="icon" type="image/svg+xml" href="/img/logo-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0291b6; --green:#0a3340; --green-2:#0d4a5c; --cream:#f7fafb; --sand:#e3edf0;
+  --brown:#046f8c; --orange:#f26b0f; --orange-d:#d4590a; --ink:#1c1c1c; --muted:#56696f;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
+.wrap{width:min(1100px,92%);margin:0 auto}
+section{padding:64px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-weight:600;margin-bottom:10px}
+.section-title{font-size:clamp(1.6rem,4.5vw,2.4rem);color:var(--green);margin-bottom:12px}
+.section-sub{color:var(--muted);max-width:620px;margin-bottom:36px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:.2s;cursor:pointer}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-d)}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--green)}
+.btn-outline{border-color:var(--green);color:var(--green);background:transparent}
+.btn-outline:hover{background:var(--green);color:#fff}
+.btn-block{width:100%}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--sand)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+.brand{display:inline-flex;align-items:center;text-decoration:none}
+.brand img{height:46px;width:auto}
+.rot{display:block;color:var(--orange);font-style:italic;min-height:1.25em;transition:opacity .35s ease,transform .35s ease}
+.rot.out{opacity:0;transform:translateY(8px)}
+.foot-logo{height:64px;width:auto;margin:0 auto 12px;filter:brightness(0) invert(1);opacity:.95}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+.navlinks{display:none;gap:22px;align-items:center;margin-left:auto;margin-right:22px}
+.navlinks a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--green)}
+.navlinks a:hover{color:var(--orange)}
+@media(min-width:760px){.navlinks{display:flex}}
+.dgrid{display:grid;gap:18px}
+.dcard{background:#fff;border:1px solid var(--sand);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;position:relative}
+.dcard .ico{width:46px;height:46px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+.dcard h3{font-size:1.2rem;color:var(--green);margin-bottom:6px}
+.dcard p{color:var(--muted);font-size:.95rem;flex:1;margin-bottom:18px}
+.dcard .dtag{position:absolute;top:18px;right:18px;background:rgba(242,107,15,.12);color:var(--orange-d);font-size:.74rem;font-weight:600;padding:3px 10px;border-radius:999px}
+.dcard .dact{display:flex;flex-wrap:wrap;gap:10px}
+.dcard .dact .btn{padding:10px 18px;font-size:.92rem}
+@media(min-width:760px){.dgrid{grid-template-columns:repeat(3,1fr)}}
+.cmpwrap{margin-top:34px;overflow-x:auto;border:1px solid var(--sand);border-radius:var(--radius);background:#fff}
+.cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:.94rem}
+.cmp th,.cmp td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--sand);vertical-align:top}
+.cmp thead th{background:var(--green);color:#fff;font-weight:600}
+.cmp tbody th{color:var(--green);font-weight:600;width:22%}
+.cmp td{color:var(--muted)}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmph{margin:34px 0 4px;font-size:1.15rem;color:var(--green)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:56px 0 72px;background:radial-gradient(800px 480px at 88% 8%,rgba(242,107,15,.30),transparent 60%),radial-gradient(700px 520px at 6% 100%,rgba(2,145,182,.40),transparent 62%),linear-gradient(135deg,var(--green) 0%,var(--green-2) 100%)}
+.hero .wm{position:absolute;left:-70px;bottom:-90px;width:360px;opacity:.07;filter:brightness(0) invert(1);pointer-events:none}
+.hero-grid{position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:.84rem;color:#e6f0f2}
+.chips span::before{content:"✓ ";color:#ff9a52;font-weight:700}
+.collage{position:relative;width:min(100%,460px);height:440px;margin:0 auto}
+.pcard{position:absolute;width:190px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:4px solid #fff;box-shadow:0 18px 36px rgba(0,0,0,.4);background:#fff}
+.pcard img,.pcard video{width:100%;height:100%;object-fit:cover;display:block}
+.pc1{left:0;top:44px;transform:rotate(-7deg);z-index:1}
+.pc2{right:0;top:0;transform:rotate(6deg);z-index:1}
+.pbooth{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:390px;width:auto;z-index:2;filter:drop-shadow(0 18px 28px rgba(0,0,0,.45))}
+.sticker{position:absolute;right:4px;bottom:34px;z-index:3;width:96px;height:96px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:.72rem;letter-spacing:.06em;line-height:1.1;transform:rotate(10deg);box-shadow:0 8px 20px rgba(0,0,0,.35);border:3px dashed rgba(255,255,255,.75)}
+.sticker b{display:block;font-family:'Playfair Display',serif;font-size:1.55rem;letter-spacing:0}
+@media(max-width:859px){.hero{padding-top:28px}.collage{order:-1;height:300px;width:min(100%,380px)}.pcard{width:128px}.pc1{top:30px}.pbooth{height:264px}.sticker{width:74px;height:74px;font-size:.6rem;bottom:20px}.sticker b{font-size:1.2rem}}
+.hero-grid{display:grid;gap:36px;align-items:center}
+.badge{display:inline-block;background:rgba(232,80,31,.18);color:#ffb59c;border:1px solid rgba(232,80,31,.5);padding:6px 14px;border-radius:999px;font-size:.82rem;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,6.5vw,3.3rem);margin-bottom:16px}
+.hero h1 em{color:var(--orange);font-style:italic}
+.hero p.lead{font-size:1.08rem;color:#d4dede;max-width:520px;margin-bottom:26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-img{display:flex;justify-content:center}
+.hero-img img{max-height:420px;width:auto;filter:drop-shadow(0 18px 28px rgba(0,0,0,.4))}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.2fr .8fr}}
+
+/* promises */
+.promises{display:grid;gap:18px}
+.promise{background:#fff;border-radius:var(--radius);padding:26px;border:1px solid var(--sand)}
+.promise .num{width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-family:'Playfair Display',serif;font-weight:700;margin-bottom:14px}
+.promise h3{font-size:1.2rem;color:var(--green);margin-bottom:6px}
+.promise p{color:var(--muted);font-size:.96rem}
+@media(min-width:760px){.promises{grid-template-columns:repeat(3,1fr)}}
+
+/* packages */
+.packages{background:var(--sand)}
+.pkg-grid{display:grid;gap:20px}
+.pkg{background:#fff;border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;border:2px solid transparent;position:relative}
+.pkg.featured{border-color:var(--orange);box-shadow:0 14px 36px rgba(232,80,31,.18)}
+.pkg .tag{position:absolute;top:-13px;left:22px;background:var(--orange);color:#fff;font-size:.76rem;font-weight:600;padding:4px 12px;border-radius:999px}
+.pkg h3{font-size:1.35rem;color:var(--green)}
+.pkg .what{color:var(--muted);font-size:.92rem;margin:4px 0 14px}
+.price{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--brown);font-weight:700}
+.price .old{display:block;font-family:Inter,sans-serif;font-size:.95rem;color:var(--muted);text-decoration:line-through;font-weight:400}
+.chip{display:inline-block;vertical-align:middle;background:rgba(242,107,15,.12);color:var(--orange-d);font-family:Inter,sans-serif;font-size:.74rem;font-weight:600;padding:3px 9px;border-radius:999px;margin-left:4px}
+.promo-bar{background:var(--orange);color:#fff;border-radius:var(--radius);padding:14px 18px;margin-bottom:28px;font-size:.96rem;text-align:center}
+.promo-bar b{font-weight:600}
+.dold{text-decoration:line-through;opacity:.55;font-weight:400;margin-right:6px}
+.dchip{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
+.normal-only{display:none}
+.price small{font-family:Inter,sans-serif;font-size:.82rem;color:var(--muted);font-weight:400}
+.pkg ul{list-style:none;margin:16px 0 22px;flex:1}
+.pkg li{padding:6px 0 6px 26px;position:relative;font-size:.94rem;border-bottom:1px dashed var(--sand)}
+.pkg li:last-child{border-bottom:none}
+.pkg li::before{content:"✓";position:absolute;left:0;color:var(--orange);font-weight:700}
+@media(min-width:700px){.pkg-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.pkg-grid{grid-template-columns:repeat(3,1fr)}}
+.more{margin-top:28px;background:#fff;border-radius:var(--radius);padding:6px 22px}
+details summary{cursor:pointer;font-weight:600;color:var(--green);padding:16px 0;list-style:none}
+details summary::after{content:"+";float:right;color:var(--orange);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+.tbl{width:100%;border-collapse:collapse;font-size:.92rem;margin-bottom:14px}
+.tbl th,.tbl td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--sand)}
+.tbl th{color:var(--green)}
+.note{font-size:.86rem;color:var(--muted);margin-top:14px}
+
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--sand);border-radius:var(--radius);padding:22px 22px 22px 70px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:700}
+.step h3{font-size:1.05rem;color:var(--green);font-family:Inter,sans-serif;font-weight:600}
+.step p{color:var(--muted);font-size:.92rem}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-items:start}
+.gallery img,.gallery video{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:#dfe9ec;display:block}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr)}}
+
+/* terms */
+.terms ul{padding-left:20px;color:var(--muted);font-size:.94rem}
+.terms li{margin:6px 0}
+
+/* cta */
+.final{background:var(--green);color:#fff;text-align:center}
+.final h2{font-size:clamp(1.6rem,5vw,2.4rem);margin-bottom:12px}
+.final p{color:#cfdcdc;max-width:540px;margin:0 auto 26px}
+footer{background:#0f1f20;color:#9fb1b1;padding:28px 0;font-size:.88rem;text-align:center}
+footer a{color:#fff}
+
+/* floating wa */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+
+.hero-grid{grid-template-columns:1fr!important}
+.hero .lead{max-width:640px}
+.vsteps .step h3{margin-bottom:6px}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1475181970758114');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1475181970758114&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Krisan Studio"><img src="/img/logo-wordmark.svg" alt="Krisan Studio" width="90" height="46"></a>
+    <nav class="navlinks" aria-label="Menu"><a href="#digital">Paket &amp; Harga</a><a href="#cara">Cara Kerja</a><a href="/virtual/">Coba Demo</a></nav>
+    <a class="btn btn-primary" data-wa="Halo Krisan Studio, saya tertarik promo 50% Photobooth Virtual." href="#">Chat WhatsApp</a>
+  </div>
+</header>
+<section class="hero">
+  <img class="wm" src="/img/logo-icon.svg" alt="" aria-hidden="true">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge dpromo-only">Diskon 50% · sampai 12 Desember 2026</span>
+      <h1>Photobooth Virtual untuk <span class="rot">acara di seluruh Indonesia</span></h1>
+      <p class="lead">Tamu scan QR, pilih frame dan stiker, lalu foto lewat HP masing-masing. Tanpa instal aplikasi, tanpa sewa alat, mulai <b class="dnow" data-normal="Rp99.000" data-promo="Rp49.500">Rp49.500</b> per acara.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="/virtual/">Coba Demo Sekarang</a>
+        <a class="btn btn-ghost" data-wa="Halo Krisan Studio, saya tertarik promo 50% Photobooth Virtual untuk acara saya. Tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Tanya via WhatsApp</a>
+      </div>
+      <div class="chips"><span>Tanpa instal aplikasi</span><span>Frame custom</span><span>Album bersama</span><span>Seluruh Indonesia</span></div>
+    </div>
+  </div>
+</section>
+<section id="digital">
+  <div class="wrap">
+    <p class="eyebrow">Layanan Digital</p>
+    <h2 class="section-title">Photobooth Virtual untuk acara di mana saja</h2>
+    <p class="section-sub">Tamu cukup scan QR dan foto lewat HP masing-masing, tanpa instal aplikasi. Bisa dipakai di acara di kota mana pun di Indonesia, tanpa kru dan alat di lokasi.</p>
+    <div class="promo-bar dpromo-only"><b>Promo opening: diskon 50% khusus produk digital.</b> Berlaku untuk semua paket Photobooth Virtual (Kamera Disposable ikut di paket Plus dan Unlimited). Pesan sampai 12 Desember 2026.</div>
+    <div class="dgrid">
+      <div class="dcard">
+        <div class="ico" aria-hidden="true">📸</div>
+        <h3>Photobooth Virtual <span class="dchip dpromo-only">Diskon 50%</span></h3>
+        <p>Tamu scan QR, pilih frame dan stiker, pose dengan hitung mundur, lalu unduh strip foto atau GIF-nya dari HP. Frame bisa dibuat khusus untuk acaramu, dan fotonya bisa masuk album bersama.</p>
+        <div class="dact"><a class="btn btn-primary" href="/virtual/">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik promo 50% Photobooth Virtual untuk acara saya. Tanggal acara: ____ , lokasi: ____" href="#">Tanya Paket</a></div>
+      </div>
+      <div class="dcard">
+        <div class="ico" aria-hidden="true">🎞️</div>
+        <h3>Kamera Disposable <span class="dchip dpromo-only">Diskon 50%</span></h3>
+        <p>Kamera sekali pakai virtual: tiap tamu dapat jatah jepretan dengan pilihan filter ala film, dan semua foto langsung terkumpul di album bersama acara.</p>
+        <div class="dact"><a class="btn btn-primary" href="/virtual/kamera.html?demo=1">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik promo 50% Kamera Disposable virtual untuk acara saya. Tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Tanya Paket</a></div>
+      </div>
+    </div>
+    <h3 class="cmph">Paket Photobooth Virtual</h3>
+    <p class="section-sub" style="margin-bottom:14px">Harga per acara, sekali bayar. Tamu cukup scan QR dari HP, tanpa instal aplikasi.</p>
+    <div class="cmpwrap"><table class="cmp">
+      <thead><tr><th></th><th>Mini</th><th>Standar</th><th>Plus</th><th>Unlimited</th></tr></thead>
+      <tbody>
+        <tr><th>Harga</th><td><span class="dold dpromo-only">Rp99.000</span><strong class="dnow" data-normal="Rp99.000" data-promo="Rp49.500">Rp49.500</strong></td><td><span class="dold dpromo-only">Rp199.000</span><strong class="dnow" data-normal="Rp199.000" data-promo="Rp99.500">Rp99.500</strong></td><td><span class="dold dpromo-only">Rp349.000</span><strong class="dnow" data-normal="Rp349.000" data-promo="Rp174.500">Rp174.500</strong></td><td><span class="dold dpromo-only">Rp599.000</span><strong class="dnow" data-normal="Rp599.000" data-promo="Rp299.500">Rp299.500</strong></td></tr>
+        <tr><th>Jumlah tamu</th><td>Sampai 30</td><td>Sampai 100</td><td>Sampai 250</td><td>Tanpa batas</td></tr>
+        <tr><th>Frame</th><td>Frame standar</td><td>1 frame custom</td><td>Frame custom tanpa batas</td><td>Frame custom tanpa batas</td></tr>
+        <tr><th>Tema personal &amp; kartu QR</th><td>-</td><td>Ya</td><td>Ya</td><td>Ya</td></tr>
+        <tr><th>Ucapan suara &amp; Kamera Disposable</th><td>-</td><td>-</td><td>Ya</td><td>Ya</td></tr>
+        <tr><th>Album aktif</th><td>30 hari</td><td>60 hari</td><td>90 hari</td><td>180 hari</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:14px"><a class="btn btn-primary" data-wa="Halo Krisan Studio, saya tertarik promo 50% paket Photobooth Virtual. Paket yang dipilih: ____ , tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Pesan Paket Virtual</a></p>
+    <h3 class="cmph">Photobooth Virtual atau Kamera Disposable?</h3>
+    <p class="section-sub" style="margin-bottom:14px">Keduanya dipakai dari HP tamu tanpa instal aplikasi, tapi rasanya berbeda. Bisa juga dipakai bersamaan di satu acara.</p>
+    <div class="cmpwrap"><table class="cmp">
+      <thead><tr><th></th><th>Photobooth Virtual</th><th>Kamera Disposable</th></tr></thead>
+      <tbody>
+        <tr><th>Rasanya</th><td>Sesi foto berpose dengan hitung mundur 3-2-1, frame, dan stiker</td><td>Jepret bebas kapan saja seperti kamera sekali pakai</td></tr>
+        <tr><th>Hasil</th><td>Satu strip atau kolase berframe, plus GIF animasi</td><td>Foto candid bercap tanggal dengan filter film</td></tr>
+        <tr><th>Jumlah foto</th><td>Beberapa foto per sesi, boleh ulang</td><td>Dibatasi jatah per tamu, jadi tamu memilih momen</td></tr>
+        <tr><th>Frame khusus acara</th><td>Ya, desain frame sesuai tema acaramu</td><td>Tidak, gayanya ditentukan pilihan filter</td></tr>
+        <tr><th>Album bersama</th><td>Tamu memilih foto mana yang disimpan ke album</td><td>Setiap jepretan otomatis masuk album</td></tr>
+        <tr><th>Cocok untuk</th><td>Pojok foto di pelaminan atau meja booth</td><td>Foto spontan dari seluruh sudut acara</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+<section class="packages">
+  <div class="wrap">
+    <p class="eyebrow">Suasana Acara</p>
+    <h2 class="section-title">Acara seperti ini, makin seru dengan Photobooth Virtual</h2>
+    <p class="section-sub">Beberapa acara yang pernah kami tangani. Photobooth Virtual bisa dipakai di pernikahan, ulang tahun, wisuda, sampai gathering kantor.</p>
+    <div class="gallery">
+      <img src="/img/g-group.jpg" alt="Tamu berpose di depan backdrop sequin" width="450" height="600" loading="lazy">
+      <img src="/img/g-birthday.jpg" alt="Foto bersama di acara ulang tahun" width="450" height="600" loading="lazy">
+      <img src="/img/g-pelaminan.jpg" alt="Photobooth di depan pelaminan" width="450" height="600" loading="lazy">
+      <img src="/img/g-prints.jpg" alt="Tamu memegang hasil foto strip" width="450" height="600" loading="lazy">
+    </div>
+  </div>
+</section>
+<section id="cara">
+  <div class="wrap">
+    <p class="eyebrow">Cara Kerja</p>
+    <h2 class="section-title">Dari pesan sampai tamu foto</h2>
+    <p class="section-sub">Semuanya online dan lewat WhatsApp, jadi tidak ada kru atau alat yang perlu dikirim.</p>
+    <div class="steps vsteps">
+      <div class="step"><h3>Pilih paket</h3><p>Chat tanggal acara, perkiraan jumlah tamu, dan paket yang kamu minati.</p></div>
+      <div class="step"><h3>Bayar &amp; kirim tema</h3><p>Setelah pembayaran, kirim tema dan warna acaramu untuk desain frame.</p></div>
+      <div class="step"><h3>Terima link &amp; QR</h3><p>Kami kirim link photobooth dan kartu QR untuk dicetak atau dibagikan.</p></div>
+      <div class="step"><h3>Tamu foto</h3><p>Tamu scan QR, berpose, dan unduh hasilnya langsung dari HP.</p></div>
+    </div>
+  </div>
+</section>
+<section class="terms">
+  <div class="wrap">
+    <p class="eyebrow">Syarat Singkat</p>
+    <h2 class="section-title">Yang perlu diketahui</h2>
+    <ul>
+      <li>Harga per acara, sekali bayar. Promo 50% berlaku untuk pemesanan sampai 12 Desember 2026.</li>
+      <li>Tamu membutuhkan HP dengan kamera dan koneksi internet di lokasi acara.</li>
+      <li>Album aktif sesuai paket (30 sampai 180 hari), setelah itu foto sebaiknya sudah diunduh.</li>
+      <li>Frame custom dikerjakan setelah tema dan warna acara kami terima.</li>
+    </ul>
+    <p class="note">Detail lengkap kami kirim saat konfirmasi pemesanan.</p>
+  </div>
+</section>
+<section class="final">
+  <div class="wrap">
+    <h2>Siap bikin acaramu lebih seru?</h2>
+    <p>Kirim tanggal acara dan perkiraan jumlah tamu, kami bantu pilihkan paket yang pas.</p>
+    <a class="btn btn-primary" data-wa="Halo Krisan Studio, saya tertarik promo 50% Photobooth Virtual. Tanggal acara: ____ , perkiraan jumlah tamu: ____ , paket: ____" href="#">Chat via WhatsApp</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img class="foot-logo" src="/img/logo-wordmark.svg" alt="Krisan Studio" width="126" height="64">
+    <p>Jakarta · WhatsApp 0857-1473-8696 · <a href="https://instagram.com/krisanstudio.id" rel="noopener">@krisanstudio.id</a></p>
+    <p style="margin-top:6px"><a href="/">Photobooth &amp; 360 Video Booth (Jabodetabek)</a> · <a href="/virtual/">Coba Demo</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  var dend = Date.UTC(2026,11,12,16,59,59);
+  if(Date.now() > dend){
+    document.querySelectorAll(".dpromo-only").forEach(function(e){e.style.display="none"});
+    document.querySelectorAll(".dnow").forEach(function(e){e.textContent=e.getAttribute("data-normal")});
+    document.querySelectorAll("[data-wa]").forEach(function(a){a.setAttribute("data-wa",a.getAttribute("data-wa").replace("promo 50% ",""))});
+  }
+})();
+(function(){
+  var NUM = "6285714738696";
+  var src = "";
+  try{
+    var p = new URLSearchParams(location.search);
+    var s = p.get("utm_source") || "";
+    var c = p.get("utm_campaign") || "";
+    if(s || c){ src = " [" + [s,c].filter(Boolean).join("/") + "]"; }
+  }catch(e){}
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    a.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent(a.getAttribute("data-wa") + src);
+    a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener("click", function(){
+      try{ if(window.fbq){ fbq("track","Contact"); } }catch(e){}
+    });
+  });
+})();
+</script>
+</body>
+</html>
