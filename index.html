@@ -64,6 +64,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdro
 .dcard .dact{display:flex;flex-wrap:wrap;gap:10px}
 .dcard .dact .btn{padding:10px 18px;font-size:.92rem}
 @media(min-width:760px){.dgrid{grid-template-columns:repeat(3,1fr)}}
+.cmpwrap{margin-top:34px;overflow-x:auto;border:1px solid var(--sand);border-radius:var(--radius);background:#fff}
+.cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:.94rem}
+.cmp th,.cmp td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--sand);vertical-align:top}
+.cmp thead th{background:var(--green);color:#fff;font-weight:600}
+.cmp tbody th{color:var(--green);font-weight:600;width:22%}
+.cmp td{color:var(--muted)}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmph{margin:34px 0 4px;font-size:1.15rem;color:var(--green)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;padding:56px 0 72px;background:radial-gradient(800px 480px at 88% 8%,rgba(242,107,15,.30),transparent 60%),radial-gradient(700px 520px at 6% 100%,rgba(2,145,182,.40),transparent 62%),linear-gradient(135deg,var(--green) 0%,var(--green-2) 100%)}
@@ -217,17 +225,29 @@ footer a{color:#fff}
       <div class="dcard">
         <div class="ico" aria-hidden="true">📸</div>
         <h3>Photobooth Virtual</h3>
-        <p>Tamu scan QR, pilih frame dan stiker, pose dengan hitung mundur, lalu unduh strip fotonya langsung dari HP.</p>
+        <p>Tamu scan QR, pilih frame dan stiker, pose dengan hitung mundur, lalu unduh strip foto atau GIF-nya dari HP. Frame bisa dibuat khusus untuk acaramu, dan fotonya bisa masuk album bersama.</p>
         <div class="dact"><a class="btn btn-primary" href="/virtual/">Coba Demo</a><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Photobooth Virtual untuk acara saya. Tanggal acara: ____ , lokasi: ____" href="#">Tanya Paket</a></div>
       </div>
       <div class="dcard">
-        <span class="dtag">Segera hadir</span>
         <div class="ico" aria-hidden="true">🎞️</div>
         <h3>Kamera Disposable</h3>
-        <p>Kamera sekali pakai virtual: tiap tamu dapat jatah foto, hasilnya dibuka sebagai album setelah acara selesai.</p>
-        <div class="dact"><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Kamera Disposable virtual untuk acara saya. Kabari kalau sudah tersedia ya." href="#">Kabari Saya</a></div>
+        <p>Kamera sekali pakai virtual: tiap tamu dapat jatah jepretan dengan pilihan filter ala film, dan semua foto langsung terkumpul di album bersama acara.</p>
+        <div class="dact"><a class="btn btn-outline" data-wa="Halo Krisan Studio, saya tertarik Kamera Disposable virtual untuk acara saya. Tanggal acara: ____ , perkiraan jumlah tamu: ____" href="#">Tanya Paket</a></div>
       </div>
     </div>
+    <h3 class="cmph">Photobooth Virtual atau Kamera Disposable?</h3>
+    <p class="section-sub" style="margin-bottom:14px">Keduanya dipakai dari HP tamu tanpa instal aplikasi, tapi rasanya berbeda. Bisa juga dipakai bersamaan di satu acara.</p>
+    <div class="cmpwrap"><table class="cmp">
+      <thead><tr><th></th><th>Photobooth Virtual</th><th>Kamera Disposable</th></tr></thead>
+      <tbody>
+        <tr><th>Rasanya</th><td>Sesi foto berpose dengan hitung mundur 3-2-1, frame, dan stiker</td><td>Jepret bebas kapan saja seperti kamera sekali pakai</td></tr>
+        <tr><th>Hasil</th><td>Satu strip atau kolase berframe, plus GIF animasi</td><td>Foto candid bercap tanggal dengan filter film</td></tr>
+        <tr><th>Jumlah foto</th><td>Beberapa foto per sesi, boleh ulang</td><td>Dibatasi jatah per tamu, jadi tamu memilih momen</td></tr>
+        <tr><th>Frame khusus acara</th><td>Ya, desain frame sesuai tema acaramu</td><td>Tidak, gayanya ditentukan pilihan filter</td></tr>
+        <tr><th>Album bersama</th><td>Tamu memilih foto mana yang disimpan ke album</td><td>Setiap jepretan otomatis masuk album</td></tr>
+        <tr><th>Cocok untuk</th><td>Pojok foto di pelaminan atau meja booth</td><td>Foto spontan dari seluruh sudut acara</td></tr>
+      </tbody>
+    </table></div>
   </div>
 </section>
 
